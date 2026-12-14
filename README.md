@@ -2,7 +2,7 @@
 
 Upload a photo and the app finds the objects in it and draws labelled boxes around them. The detector is **YOLOv8m trained on Open Images V7**, which recognises about 600 kinds of objects (more than the usual 80 everyday ones), served by a FastAPI backend and shown in a Next.js page.
 
-**Live demo:** _coming soon_
+**Live demo:** [yolov8-object-detection.vercel.app](https://yolov8-object-detection.vercel.app) — upload a photo to try it. An access code is required (available on request). The backend runs on Google Cloud Run and sleeps when idle, so the first request can be slow while the model loads.
 
 ## Features
 
