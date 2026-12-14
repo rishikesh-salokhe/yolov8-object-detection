@@ -1,0 +1,21 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Model weights are downloaded automatically; do not commit them
+*.pt
+*.onnx
+
+# Local test image
+backend/test.jpg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
